@@ -2,8 +2,6 @@
 
 This repository provides an implementation of a federated learning simulation framework with a graph-based gradient recovery mechanism.
 
-The code allows experiments where only a subset of clients participates in each round, while the server attempts to recover missing client updates using a client relationship graph.
-
 ---
 
 ## Project Structure
