@@ -6,23 +6,38 @@ The code allows experiments where only a subset of clients participates in each 
 
 ---
 
-# Project Structure
+## Project Structure
 
 ```
 GSRFL/
 │
-├── fed_graph_recovery/
-│   ├── main.py                # Entry point for training
-│   ├── config.py              # Experiment configuration
-│   ├── data_loader.py         # Dataset loading and partitioning
-│   ├── model.py               # Model definitions
-│   ├── client.py              # Client-side training logic
-│   ├── server.py              # Server aggregation logic
-│   ├── recovery.py            # Gradient recovery algorithm
-│   └── utils/                 # Utility functions
+├── fed_graph_recovery/              # Main source code
 │
-├── requirements.txt           # Python dependencies
-└── README.md                  # Project documentation
+│   ├── data/                        # Dataset loading and partitioning
+│   │   ├── datasets.py
+│   │   └── partition.py
+│   │
+│   ├── fl/                          # Federated learning core logic
+│   │   ├── aggregation.py           # Aggregation algorithms
+│   │   ├── client.py                # Client-side training
+│   │   ├── evaluate.py              # Model evaluation
+│   │   ├── graph_recovery.py        # Gradient recovery implementation
+│   │   └── server.py                # Server-side training logic
+│   │
+│   ├── models/                      # Neural network models
+│   │   ├── cnn.py
+│   │   └── factory.py
+│   │
+│   ├── utils/                       # Utility functions
+│   │   ├── common.py
+│   │   ├── config.py
+│   │   └── io.py
+│   │
+│   ├── main.py                      # Main entry for training
+│   └── __init__.py
+│
+├── requirements.txt                 # Python dependencies
+└── README.md
 ```
 
 ---
