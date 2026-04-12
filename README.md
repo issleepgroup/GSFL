@@ -135,8 +135,6 @@ Dataset loading and preprocessing are implemented in
 
 `fed_graph_recovery/data/`
 
-Users can easily add new datasets by extending the dataset loading module.
-
 ---
 
 ## Supported Models
@@ -150,7 +148,5 @@ The framework currently supports the following neural network architectures:
 Model implementations are located in
 
 `fed_graph_recovery/models/`
-
-The modular design allows users to easily integrate additional model architectures.
 
 ---
