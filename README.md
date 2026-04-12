@@ -154,15 +154,3 @@ Model implementations are located in
 The modular design allows users to easily integrate additional model architectures.
 
 ---
-
-## Citation
-
-If you use this repository, please cite
-
-```bibtex
-@inproceedings{gsrfl2025,
-  title={Parsimonious and Private Federated Learning via Graph-based Sampling and Recovery},
-  author={Liu, Shuainan and Fang, Zhongshuo and Ji, Tianxi and Li, Pan},
-  booktitle={ACM MobiHoc},
-  year={2025}
-}
