@@ -20,6 +20,43 @@ The framework is also compatible with **differentially private local training (D
 
 ## Repository Structure
 
+```text
+GSRFL/
+│
+├── fed_graph_recovery/
+│   │
+│   ├── data/
+│   │   Dataset loading and client data partitioning.
+│   │
+│   ├── models/
+│   │   Neural network model definitions.
+│   │
+│   ├── fl/
+│   │   Core federated learning components.
+│   │   ├── server.py
+│   │   │   Server-side training loop and orchestration.
+│   │   │
+│   │   ├── client.py
+│   │   │   Local client training implementation.
+│   │   │
+│   │   ├── aggregation.py
+│   │   │   Model aggregation functions.
+│   │   │
+│   │   └── graph_recovery.py
+│   │       Graph construction and update recovery algorithms.
+│   │
+│   └── utils/
+│       Utility functions.
+│       ├── config.py
+│       ├── io.py
+│       └── seed.py
+│
+├── requirements.txt
+│   Python dependencies.
+│
+└── README.md
+    Project documentation.
+```
 
 ---
 
@@ -27,11 +64,31 @@ The framework is also compatible with **differentially private local training (D
 
 Recommended Python version
 
+```text
+Python 3.9+
+```
+Create a Conda Environment
+```text
+conda create -n gsrfl python=3.9
+conda activate gsrfl
+pip install -r requirements.txt
+```
+Typical dependencies include:
+```text
+torch
+numpy
+scikit-learn
+matplotlib
+opacus
+```
+
 ---
 
 ## Running the Code
 
-Run the default experiment
+```text
+python -m fed_graph_recovery.main
+```
 
 ---
 
